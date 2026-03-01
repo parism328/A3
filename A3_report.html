@@ -1,0 +1,136 @@
+<!DOCTYPE HTML>
+<html lang="en">
+<head>
+	<title>Vis & Society Assignment 3</title>
+	<link rel="stylesheet" href="https://vis-society.github.io/assignments/report.css" />
+</head>
+
+<body>
+	<header>
+		<h1>
+			<small>Assignment 3</small>
+			Visualization Critique &amp; Redesign
+		</h1>
+
+		<p>
+			<strong>Paris Myers</strong> — <em>A3</em>
+		</p>
+	</header>
+
+	<main>
+		<section>
+			<h2>Reading &amp; Critique</h2>
+
+			<figure>
+				<img src="https://vis-society.github.io/assets/imgs/covid-spiral.png" alt="" />
+			</figure>
+
+			<p>
+				Insights about the data/visualization:
+			</p>
+
+			<ul>
+				<li>The visualization is a clever "broad brushstroke" representation of the multi-year pandemic — generally legible and clean, with minimal text and a creative radial design that is succinct.</li>
+				<li>The graph ends with January 2022, sending an intense message: cases have dramatically gone up and are continuing to rise at an alarming rate.</li>
+				<li>The 0–150k baseline is difficult to interpret, making it hard to judge how much a given date has scaled beyond that number; the "7 day average" label pointing to the top line is also confusing.</li>
+			</ul>
+
+			<p>
+				Design Critique:
+			</p>
+
+			<p>
+				My main critique with this graph is that you start at the most recent (present day) and then have to go "backwards" in time to look at the current day in the context of the other two years. It is also strange visually to use this spiral as it (at least for me) makes the implicit conclusion that 2020 has less importance / impact. Even though 2020 does have less cases initially, the optical illusion / spiral going towards this vanishing point makes it seem like you are going back in time even more, and that therefore the 2020 data must be even less relevant. In that sense, I do feel like part of the data is minimized or hidden (even though it is not intentional — it is just a perception artifact).
+			</p>
+
+			<p>
+				At first glance, my desire is to compare 2022 with 2020 easily and directly (i.e. where did we start vs where are we now). But I find this to be challenging as the 2020 data starts slanted to be in alignment with the radial calendar design. It was also not obvious to me that the 0–150k was actually saying that 150k was the grey baseline — it is hard to judge how much a given date has scaled beyond that number. I am also interested in the color choice for the data — red for the little spikes on the protein perhaps? Red for panic? I can't help remembering what a politicized time the handling of the pandemic was — perhaps the color association of red with the virus was also political as well as a strategic choice for their users (given that the majority of NY Times readers are educated voting democrats)? (I.e. if this data were presented by say Fox News would they show it in blue instead of red?) Above all, the largest challenge I had with this graph was distinguishing scale or actual case amount. I completely misinterpreted the initial key showing the 150k case baseline, and that trickled down into my initial sketch visualizations. Lastly, the target audience (I am assuming) is people who read the New York Times. According to NY Times advertising and Pew Research Center, this means 63% of readers are under the age of 50, with 91% of the NY Times readers identifying as Democrats and 72% having a college degree. [1,2] I feel these statistics are important because it tells you for what and for whom the paper is optimizing for. (I know optimizing is a strong word — after reading their "advertising opportunities" I use it intentionally.) It is also important to note that this data was submitted as an op ed — I'm not quite sure what this means in terms of credibility, but it definitely biases my perspective towards the visualization.
+			</p>
+
+			<p>
+				Sources:<br/>
+				[1] <a href="https://letter.ly/new-york-times-readership-statistics/">https://letter.ly/new-york-times-readership-statistics/</a><br/>
+				[2] <a href="https://www.pewresearch.org/short-reads/2020/04/01/americans-main-sources-for-political-news-vary-by-party-and-age/">https://www.pewresearch.org/short-reads/2020/04/01/americans-main-sources-for-political-news-vary-by-party-and-age/</a>
+			</p>
+		</section>
+
+		<section>
+			<h2>Visualization Sketches</h2>
+
+			<figure>
+				<img src="image3.jpg" alt="Sketch 1 — radial color-coded visualization" />
+				<figcaption>
+					Sketch 1: A color-coded radial design using red, yellow, and blue to indicate high, moderate, and low case trends, maintaining the organic geometry of the original while adding clarity.
+				</figcaption>
+			</figure>
+
+			<p>
+				Design Rationale for Sketch 1:
+			</p>
+
+			<ul>
+				<li>My main focus with this first visualization is identifying <em>trends</em> rather than calling attention to only major spikes because I am interested in what was happening when things were <em>getting better</em> (e.g. what seasons do case rates improve in? What else in the world is occurring when cases go down?)</li>
+				<li>Motivation for this sketch was to make it easier to identify different "trends" in the data, particularly areas of high case numbers, while keeping the general radial form and creative nature of the graph. Since the original graph is so organic in its shape (which is interesting), I thought that color could be a way to maintain that compelling geometry while adding another layer of clarity. People have a biological intuition for color — red is bad/intense, yellow is moderate, and blue is calm or even positive. I tried to embody that in my color selection.</li>
+				<li>The color key case number estimates are not accurate at all — this is a major weak point for the graph. I realize the numbers I put are extremely not accurate at all — those numbers were based purely on my visual interpretation of the original graph. Since I misinterpreted the initial scale of the original graph all of my estimates were way off. (For the original graph, I thought the 150k was referring to the max width demonstrated by the graph key, not the grey baseline.)</li>
+			</ul>
+
+			<figure>
+				<img src="image2.jpg" alt="Sketch 2 — separated year-by-year area charts" />
+				<figcaption>
+					Sketch 2: Three separate year-by-year area charts color-coded by trend (red, yellow, blue) to give a "birds eye view" of cases across 2020–2022.
+				</figcaption>
+			</figure>
+
+			<p>
+				Design Rationale for Sketch 2:
+			</p>
+
+			<ul>
+				<li>Similar to sketch 1, my motivation for sketch 2 was to more obviously identify the periods of increasing, decreasing, or "stagnant" COVID-19 case numbers. My goal was that it would allow the viewer to have a "snapshot" of larger trends and patterns, and therefore hopefully encourage them to ask more "systems based" questions about the state of the pandemic (e.g. what months seem to be high? Are we generally lowering case amounts?)</li>
+				<li>I hoped that the viewer would be able to identify patterns throughout the data more easily through color coding (similar colors to sketch 1, red, yellow, blue) and separation by year. I wanted to visualize a birds eye view of the three years relative to each other, rather than one giant visualization. Overall, I also thought that breaking it up made it feel like more manageable bits of information that could be more "objectively" compared and analyzed. Especially because I wanted to see the "slopes" (e.g. rates) of the top of the data. Within the yellow trended parts of the graph, I further color-coded the area under the line to give a "snapshot" of if things were staying the same at a high or low case amount.</li>
+				<li>A major weakness is that I decided the shape of the graphs by looking at the original graph — my estimates are very "broad" and not accurate. Also, once again, my sense of case numbers (y axis) is completely off.</li>
+			</ul>
+
+			<figure>
+				<img src="image4.jpg" alt="Sketch 3 — Squaring the Circle, nested squares showing proportional January case counts" />
+				<figcaption>
+					Sketch 3: "Squaring the Circle: Homage to Covid-19 Rates, 2020–22, for the Month of January" — nested squares whose areas are proportional to total January case counts each year, inspired by Josef Albers' "Homage to the Square."
+				</figcaption>
+			</figure>
+
+			<p>
+				Design Rationale for Sketch 3:
+			</p>
+
+			<ul>
+				<li>After my attempt at a very "objective" demonstration of data trends in sketch 2, I was unsure of how to really emphasize the one main takeaway I gathered from the initial graph (e.g. the magnitude of more cases occurring January 2022 compared to 2020, 2021). I looked over at a poster of a Josef Albers painting "Homage to the Square" on my wall, and thought "what a great way to show ratios!" (Specifically this piece: <a href="https://www.guggenheim.org/artwork/182">https://www.guggenheim.org/artwork/182</a>) So sketch three shows the "pixelated" ratios between case amounts for only January of each year. (Hence the title, "Homage to Covid-19.")</li>
+				<li>The main weakness is that January 2020 only has 12 cases. So my sketch is not accurate. Additionally, I think my attempt at two-tone color (purple and red) for the outer rectangle is visually confusing.</li>
+				<li>Side note: I wanted to do my final visualization on this sketch, but I couldn't find a good existing data visualization tool that could do what I hoped. I did vibe code an example with Claude, however: <br/><img src="image5.png" alt="Claude-generated example of Sketch 3 concept" style="max-width:260px; margin-top:8px;" /></li>
+			</ul>
+		</section>
+
+		<section>
+			<h2>Final Visualization Design</h2>
+
+			<figure>
+				<img src="image1.png" alt="Final visualization — three area charts for 2020, 2021, and 2022 color-coded by trend" />
+				<figcaption>
+					Final visualization modeled after Sketch 2: three area charts (2020–2022) with monthly new case data, color-coded by trend direction (blue-violet for decreasing, red-orange for increasing) using a triad color scheme. Trend direction is determined by comparing the average case count of the first half of each month to the second half.
+				</figcaption>
+			</figure>
+		</section>
+
+		<section>
+			<h2>Final Writeup</h2>
+
+			<p>
+				In this final design that is modeled after my second sketch, I first tried Flourish, but ended up making it in Tableau. I manually colored each month's trend using Adobe Illustrator. I also felt this gave me more control over the expressivity of the color used. Key visual channels I focused on were 1) Color hue/saturation and 2) Area/Size, and 3) Opacity. Although the charts look simple, I specifically used a color triad colorscheme: blue-violet and red-orange. In painting, triads are used to preserve visual harmony while simultaneously holding the viewer's interest. Notably, despite the strong undertones, the color palette is also muted (e.g. less opacity). While opacity was not used to represent density, it was intentionally reduced to avoid visually overwhelming the viewer with high contrast (as BV and RO are also a complementary color pair), as muted colors feel less aggressive or bold. Additionally, by avoiding blue and red explicitly, I feel it removes any alarmist, political, or polarizing associations with the colors. My goal with this was to subtly "invite the viewer into the graph" and not fatigue the eye with a lot of visual intensity. To call attention to the general area and slope of the graphs, I decided to fill under the line as a way to "color block." This allows for someone to compare general areas or trends in the data relative to each other at a high level and across all three years easily. Additionally, my hope was this would allow someone to look at higher-level patterns within the data without getting overwhelmed by "click bait" esque emphasis on a single month or peak.
+			</p>
+
+			<p>
+				Annotation for this chart was interesting, as initially it was done automatically by Tableau. After different configurations, I decided upon this axis labeling style and format. Since my goal here is for the viewer to quickly (and neutrally) be able to assess overall trends, I intentionally made the "New Case Trends" key jump out compared to the rest of the labeling. Additionally, the "New Case Trends" box is intentionally very simple in description (increasing or decreasing) and aligned with the start of the actual graphs (rather than left or center aligned); thereby allowing your eye to easily go between. A reader looking closely may be curious as to how it was determined if the trend was increasing or decreasing, and they can easily find this information under the figure in the caption. Initially I used a 7 day average across the first and last weeks of the month to determine the trend, but weekend reporting (which was extremely low) made this method untenable. Instead, I decided to compare the average from the first half of the month to the second half. Notably, the big virus peak in January 2022 is actually labeled as <em>decreasing.</em> This was a massive solidifier in the belief that how you display the data shapes the narrative that data tells. In the graph we were initially given for A3, January 2022 is presented as the largest spike (by magnitudes). We are also not given data after January so the trend line feels terrifying and huge. In our data set, there's life after the peak of January 2022...and because of that, the trendline I colorcoded it with becomes <em>blue/violet,</em> <u>not red</u>. In this case, I did use color as an expressive encoding to establish categories or general trends rather than precise values. Lastly, to avoid distortion, I tried to represent the data in a way that didn't "strain" the reader (e.g. I feel the style of graph selected and simplicity of information presented were as streamlined as possible). Additionally, I decided to visualize only one "channel" of the data — the new case amount — because I felt it was representative of general trends/outcomes of the pandemic.
+			</p>
+		</section>
+	</main>
+</body>
+</html>
